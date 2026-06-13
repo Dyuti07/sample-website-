@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DE’ CAFÉ STUDIO | Premium Coffee &amp; Artisan Pizza</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#5f5e5e",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#fdf8f8",
+                    "on-secondary-fixed": "#1c1c19",
+                    "on-primary-fixed-variant": "#474746",
+                    "surface": "#fdf8f8",
+                    "on-tertiary": "#ffffff",
+                    "background": "#fdf8f8",
+                    "on-surface-variant": "#444748",
+                    "tertiary": "#000000",
+                    "primary-fixed": "#e5e2e1",
+                    "secondary": "#5f5e5b",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#1c1b1b",
+                    "secondary-container": "#e5e2dd",
+                    "surface-variant": "#e5e2e1",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#858383",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#ebe7e6",
+                    "surface-container-highest": "#e5e2e1",
+                    "primary": "#000000",
+                    "outline-variant": "#c4c7c7",
+                    "surface-container": "#f1edec",
+                    "surface-container-low": "#f7f3f2",
+                    "on-background": "#1c1b1b",
+                    "surface-dim": "#ddd9d8",
+                    "inverse-surface": "#313030",
+                    "on-secondary-fixed-variant": "#474743",
+                    "on-tertiary-fixed": "#261900",
+                    "on-secondary-container": "#656461",
+                    "primary-container": "#1c1b1b",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#e5e2dd",
+                    "tertiary-fixed": "#ffdea5",
+                    "inverse-primary": "#c8c6c5",
+                    "tertiary-container": "#261900",
+                    "outline": "#747878",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "on-tertiary-container": "#a17f3b",
+                    "secondary-fixed-dim": "#c9c6c2",
+                    "tertiary-fixed-dim": "#e9c176",
+                    "on-tertiary-fixed-variant": "#5d4201",
+                    "inverse-on-surface": "#f4f0ef",
+                    "on-primary-fixed": "#1c1b1b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "margin-mobile": "20px",
+                    "base": "8px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "body-lg": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "label-caps": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .studio-shadow {
+            box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.04);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        section {
+            scroll-margin-top: 80px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-margin-mobile py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-primary">DE’ CAFÉ STUDIO</span>
+</div>
+<button class="font-label-caps text-label-caps bg-primary text-on-primary px-6 py-2.5 rounded-full hover:opacity-80 transition-opacity active:scale-95 duration-150">
+                ORDER NOW
+            </button>
+</div>
+</header>
+<main class="pt-16">
+<!-- Hero Section -->
+<section class="relative h-[751px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Artisan Mexican Chicken Pizza" class="w-full h-full object-cover grayscale-[20%]" data-alt="A top-down, high-end culinary photograph of a gourmet Mexican chicken pizza on a rustic wooden table. The pizza features vibrant jalapeños, red onions, and succulent chicken pieces with perfectly charred edges and melted cheese. Warm, directional studio lighting creates soft shadows, highlighting the artisanal texture of the crust. The aesthetic is premium and moody, consistent with a minimalist design studio palette of deep browns and warm creams." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh7nSrVhdfD5aDo3dWg9EIn_43ih53sY7YKsQkkJa9Wu6cv-CzR9kMV_nbszYwAlJHICNSk-AC7fKqyeGmmlk7MbLgb18r7sdBZGSUYqE876JAqdzDvduIhoI-wmwtuvVZ-ruqSRV8e34kb90LViscVqVdNe6Xv7g3xzoX-5i1rB0z2-bBk1AbZ4ftrzVKnunajIomefqTviW6mlSIXIOhqVsrl_ucjk7jyhTa5c5lGWBAFf21cacz_Q_9BIfPMQVlINWj0zvFeEc"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-mobile max-w-container-max mx-auto w-full">
+<div class="max-w-xl space-y-6">
+<span class="font-label-caps text-label-caps text-primary/60 tracking-[0.2em]">SINCE 2024</span>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary leading-tight">
+                        Savor the <br/>Studio Experience
+                    </h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-sm">
+                        Premium Coffee &amp; Artisan Pizza in the heart of Hyderabad.
+                    </p>
+<div class="pt-4 flex gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 font-label-caps text-label-caps tracking-widest hover:opacity-90 transition-opacity">
+                            ORDER NOW
+                        </button>
+<button class="border border-primary text-primary px-8 py-4 font-label-caps text-label-caps tracking-widest hover:bg-primary hover:text-on-primary transition-all">
+                            VIEW MENU
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-section-gap px-margin-mobile max-w-container-max mx-auto">
+<div class="grid md:grid-cols-2 gap-gutter items-center">
+<div class="space-y-8">
+<div class="space-y-4">
+<span class="font-label-caps text-label-caps text-on-tertiary-container bg-tertiary-fixed px-3 py-1">OUR PHILOSOPHY</span>
+<h2 class="font-headline-md text-headline-md text-primary">The Studio Story</h2>
+</div>
+<p class="font-body-lg text-body-lg text-secondary leading-relaxed">
+                        In the bustling streets of Chanchalguda, we've carved out a sanctuary where design meets gastronomy. De’ Café Studio is more than a café—it's a curated space designed for focus and flavor.
+                    </p>
+<p class="font-body-md text-body-md text-secondary">
+                        Whether you're seeking a peaceful corner for late-night coffee or a relaxed meal with companions, our ambiance is tailored for quality. We prioritize cleanliness, artisanal precision, and a quiet atmosphere that respects your time.
+                    </p>
+<div class="grid grid-cols-2 gap-4 pt-4 border-t border-outline-variant/30">
+<div>
+<span class="block font-headline-sm text-headline-sm">12 AM</span>
+<span class="font-label-caps text-label-caps text-secondary">LATE NIGHT COMFORT</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm">HYD</span>
+<span class="font-label-caps text-label-caps text-secondary">LOCAL ROOTS</span>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-[4/5] bg-secondary-container overflow-hidden">
+<img alt="Café Interior" class="w-full h-full object-cover" data-alt="A minimalist and quiet café interior featuring high-end architectural design with clean lines, natural wood surfaces, and soft ambient lighting. Large windows allow for a view of the Hyderabad evening, while the interior remains serene and spacious. The furniture is mid-century modern, and the overall atmosphere is sophisticated, airy, and professional. The color palette emphasizes soft greys, warm wood tones, and crisp blacks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvYER1efIr2XylXQdTldLuUc0M9dlliUzMBnHYn-AKtoz55VxL_po7LITGpTThfCk5xuAng8-ucfbEOd6kavDqzGxfOMb1SKR_4v59HEne7mALokim0L2zj5wddKw6PvNgdTI23rGDeXjtDouqbYCJ8nZx0vvLKyhPFBdle0fttFr-pGrQGh6i1fC_dswjEnVMYM61R2_h1Oo5jrQ8SvkBHOsp59eFPtyrxdEz-L_ETnlG1tg3x7lmdl291STLDxlxanRF81EgOzA"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-surface p-8 studio-shadow hidden md:block">
+<p class="font-headline-sm text-headline-sm italic">"Precision in every pour."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section (Bento Style) -->
+<section class="py-section-gap bg-surface-container-low px-margin-mobile">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline-md text-headline-md text-primary">The Studio Curations</h2>
+<p class="font-body-md text-body-md text-secondary max-w-lg mx-auto">Selected specialties crafted with meticulous attention to detail.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Artisan Coffee -->
+<div class="bg-surface p-base studio-shadow group hover:-translate-y-1 transition-transform duration-300">
+<div class="aspect-square bg-secondary-container overflow-hidden mb-6">
+<img alt="Latte Art" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close-up of a perfectly poured latte art heart in a minimalist matte black ceramic cup. The milk foam is silky and micro-textured, set against a rich, dark espresso background. The lighting is focused and soft, emphasizing the professional quality and aesthetic appeal of the coffee. The setting is a clean, stone-textured café counter in a high-end design studio environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoHGyj9d9ByGva1TooyLg8LoNWsoz175ra12R8i5q-FM_4X_njWkPvcwPX7qHh4IvxLvL-Yp15aEhhDUpe4_0FAk0adzeZ1FXCM6nU50_x3Bn6cNsZxglhVpVzUP1cLyAnrFBPvsvxkutpe5bk-CoxexiOO2ETL35qpu1d3YQ9FV2Kq4glJEojMCMov4skjB4j_Y68FYgIpsCc6fC_BEChnC7ueXH4OUhPsayBUV3JVq0vW5DXDWw_5TsgZQYlC1e9adYjxEX9uNo"/>
+</div>
+<div class="px-4 pb-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary">coffee</span>
+<h3 class="font-headline-sm text-headline-sm">Artisan Coffee</h3>
+</div>
+<p class="font-body-md text-body-md text-secondary">Ethically sourced beans, roasted to perfection and brewed with studio precision.</p>
+</div>
+</div>
+<!-- Gourmet Pizzas -->
+<div class="bg-surface p-base studio-shadow group md:mt-12 hover:-translate-y-1 transition-transform duration-300">
+<div class="aspect-square bg-secondary-container overflow-hidden mb-6">
+<img alt="Mexican Chicken Pizza" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A gourmet Mexican Chicken Pizza presented on a dark slate board. The pizza features spicy grilled chicken, fresh jalapeños, sweet corn, and a drizzle of crema, all atop a thin, bubbly Neapolitan-style crust. The vibrant colors of the toppings contrast beautifully with the dark background. The scene is shot with a shallow depth of field, highlighting the artisanal quality of the ingredients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3tQRS5BsFG1Gr1XrP384OGTFSj0sm74Pzrldr6lhG_YKlKclLRUlODc1Y2KX1h2R9moLJCeNqbd6Wi52LaHC7AzbFAEaPpLvcdOZM7Oilld7C7DJoL_mCMNnywdOb8GEWLSQYQjO9ursMx2ItaTJYfosFrV5-t8WAC32YROsrpZfuL9co4Yuy7W9cw_smIJZtjYe70ibcCUMFnYzJS7CxnExIH_XaLKZlK8K24TPsW1zKKtCfUDwSQf58qEdiRdnqK9RFo_9O6sw"/>
+</div>
+<div class="px-4 pb-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary">local_pizza</span>
+<h3 class="font-headline-sm text-headline-sm">Gourmet Pizzas</h3>
+</div>
+<p class="font-body-md text-body-md text-secondary">Highlighting our signature Mexican Chicken Pizza with bold, artisan flavors.</p>
+</div>
+</div>
+<!-- Cozy Ambiance -->
+<div class="bg-surface p-base studio-shadow group hover:-translate-y-1 transition-transform duration-300">
+<div class="aspect-square bg-secondary-container overflow-hidden mb-6">
+<img alt="Quiet Ambiance" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A peaceful and quiet corner of a modern café during late evening. A single warm light hangs over a minimalist wooden table, creating an intimate and focused atmosphere. The background is softly blurred, showing a clean and hygienic environment. This image captures the essence of a serene studio space perfect for deep work or quiet conversation in Hyderabad." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-RnCI89eJ5qmgpFzH5RVlXoWH8qmmaeyrTnn1iZVjP1U3Ff_bQwL4SFeF5u35p81_8rsGoOv0pG02_c3lLqBpwU2Py5oA_NqJ8DyIB1eevCoYfiQJC4S6-7eOUeGwyUt8cQNiTdpu8BYO7p4AmnbNXQblaDPQThs1-KSIyCSc_sD9yJVD8SZ7DWIo53D4f1jaaY6wIYiIOlAPixPnQtWhmRoD9yaK-nUWFK1mo9r00qeIcyrXOi0lyniWaMkEDqJsf97-bncvz40"/>
+</div>
+<div class="px-4 pb-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+<h3 class="font-headline-sm text-headline-sm">Cozy Ambiance</h3>
+</div>
+<p class="font-body-md text-body-md text-secondary">A curated sanctuary designed for quiet moments and high-quality focus.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-section-gap px-margin-mobile max-w-container-max mx-auto overflow-hidden">
+<h2 class="font-headline-md text-headline-md text-primary text-center mb-16 underline decoration-tertiary-fixed underline-offset-8">Studio Voices</h2>
+<div class="flex flex-col md:flex-row gap-gutter">
+<div class="flex-1 bg-surface-container p-12 border-l-4 border-primary">
+<span class="material-symbols-outlined text-4xl text-primary/20 mb-6" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<p class="font-headline-sm text-headline-sm text-primary mb-8 italic leading-snug">
+                        "Veg pizza is too good and night view the place is look very cool"
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center font-bold">SK</div>
+<span class="font-label-caps text-label-caps tracking-widest">SAIF KHAN</span>
+</div>
+</div>
+<div class="flex-1 bg-secondary-container p-12 border-l-4 border-on-secondary-container">
+<span class="material-symbols-outlined text-4xl text-on-secondary-container/20 mb-6" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<p class="font-headline-sm text-headline-sm text-on-secondary-container mb-8 italic leading-snug">
+                        "Very good ambience, Good service, clean and hygienic place"
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-on-secondary-fixed text-surface flex items-center justify-center font-bold">TN</div>
+<span class="font-label-caps text-label-caps tracking-widest text-on-secondary-container">TASMIYA NAJEEB</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Hours Section -->
+<section class="py-section-gap px-margin-mobile bg-primary text-on-primary">
+<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-12 items-center">
+<div class="space-y-8">
+<div class="space-y-4">
+<h2 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg">Find the Studio</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container">We are located in the heart of Chanchalguda, providing a refined escape from the city rush.</p>
+</div>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined mt-1">location_on</span>
+<div>
+<p class="font-body-lg text-body-lg">Ashraf Nagar, Chanchalguda</p>
+<p class="font-body-md text-body-md text-on-primary-container">Hyderabad, Telangana</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined mt-1">schedule</span>
+<div>
+<p class="font-body-lg text-body-lg">Open until 12 AM</p>
+<p class="font-body-md text-body-md text-on-primary-container">Daily Service</p>
+</div>
+</div>
+</div>
+</div>
+<div class="h-80 w-full bg-primary-container rounded-lg overflow-hidden grayscale">
+<!-- Map Placeholder -->
+<div class="w-full h-full relative group">
+<img alt="Map location" class="w-full h-full object-cover opacity-50" data-location="Hyderabad" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDim39ecoyd34gHfM5iTWMgJe8Yrs-AwWrtElxXTDcvv1FRgXA5YIEf0kFFmPwQ0fQVcOoqciay_shpTIVy_1Uf37QMO8ug44zcMhCvUULxVLCrdCekJYF6rdjccUo0w3tPDRSoq0Lba7RLVOaJsjVOnWmgU2AGA2Po6Bby5Quu8KesmtZRcJOq0sbi0j5mn5RShM8orecHCceyKCt8iVi2as-RHLNOxl_ic0M90ZRd-qOpeQ7bsten96YbbYU9DtP_PrrkXq9Gqjg"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-primary text-on-primary px-6 py-3 rounded-full flex items-center gap-2 studio-shadow">
+<span class="material-symbols-outlined">directions</span>
+<span class="font-label-caps text-label-caps">GET DIRECTIONS</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap text-center px-margin-mobile relative overflow-hidden">
+
+<div class="max-w-2xl mx-auto relative z-10 space-y-10">
+<h2 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary">Ready for a <br/>Coffee Break?</h2>
+<p class="font-body-lg text-body-lg text-secondary">Join us at the studio for an artisanal experience that redefines local dining.</p>
+<button class="bg-primary text-on-primary px-12 py-5 font-label-caps text-label-caps tracking-[0.2em] hover:scale-105 transition-transform">
+                    VISIT US TODAY
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-secondary-container text-on-secondary-container w-full pt-20 pb-12 border-t border-outline-variant/20">
+<div class="flex flex-col items-start px-margin-mobile gap-12 max-w-container-max mx-auto">
+<div class="w-full flex flex-col md:flex-row justify-between items-start gap-12">
+<div class="space-y-6">
+<span class="font-headline-sm text-headline-sm text-primary">DE’ CAFÉ STUDIO</span>
+<p class="max-w-xs font-body-md text-body-md text-on-secondary-container/70">
+                        Crafting premium experiences through design-led hospitality. Hyderabad's premier late-night studio café.
+                    </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-2 gap-16">
+<div class="space-y-4">
+<span class="font-label-caps text-label-caps text-primary">LOCATION</span>
+<ul class="space-y-2 font-body-md text-body-md text-on-secondary-container/70">
+<li>Ashraf Nagar</li>
+<li>Chanchalguda</li>
+<li>Hyderabad</li>
+</ul>
+</div>
+<div class="space-y-4">
+<span class="font-label-caps text-label-caps text-primary">CONNECT</span>
+<ul class="space-y-2 font-body-md text-body-md text-on-secondary-container/70">
+<li><a class="hover:text-primary transition-colors" href="#">Instagram</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Facebook</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Twitter</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="w-full pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-label-caps text-label-caps text-on-secondary-container/50">© 2024 DE’ CAFÉ STUDIO. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-8">
+<a class="font-label-caps text-label-caps text-on-secondary-container/50 hover:text-primary transition-colors" href="#">PRIVACY POLICY</a>
+<a class="font-label-caps text-label-caps text-on-secondary-container/50 hover:text-primary transition-colors" href="#">TERMS OF SERVICE</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple reveal animation on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-8');
+            observer.observe(section);
+        });
+
+        // Interactive Header Shrink
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.add('py-4');
+                header.classList.remove('py-2');
+            }
+        });
+    </script>
+</body></html>
